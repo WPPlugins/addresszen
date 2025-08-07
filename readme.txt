@@ -1,0 +1,111 @@
+=== AddressZen ===
+Contributors: addresszen
+Donate link: https://addresszen.com/
+Tags: address, validation, search, checkout, data, addresszen
+Requires at least: 5.0
+Tested up to: 6.8
+Stable tag: 1.0.0
+Requires PHP: 7.4.0
+License: MIT
+License URI: https://github.com/addresszen/woocommerce/blob/master/LICENSE
+
+AddressZen Address Autocomplete for WooCommerce
+
+== Description ==
+
+The AddressZen extension verifies US and international addresses directly on your WooCommerce forms. As users type, it catches errors, auto-corrects mistakes, and displays accurate suggestions in real time, reducing the risk of incomplete or invalid entries.
+
+Address data is sourced from USPS and other trusted global providers. For US addresses, results are formatted to USPS standards and include secondary details like apartment, floor, or suite numbers.  The plugin also accounts for language and formatting differences across regions, making it ideal for ecommerce stores that ship internationally. With cleaner data at checkout, you’ll see fewer failed deliveries, faster order processing, and a better shopping experience for your customers.
+
+= Benefits =
+
+- *Speed up the Checkout Process.* Reduce the time it takes to accurately insert an address on your checkout
+- *Increase Deliverability.* Reduce failed deliveries by making address entry easier and less error prone
+- *Ensure Data Quality.* Ensure the address information you collect is complete, consistent, and ready for use across systems
+
+= How It Works =
+
+AddressZen Autocomplete can be added to:
+
+- Billing address forms
+- Shipping address forms
+- Account address forms
+
+= Features =
+
+- *Comprehensive Data:* Access accurate and up-to-date address data for the US and over 240 countries and territories
+- *Error Correction:* Catches and corrects typos and formatting issues automatically, making sure addresses are in the right local format
+- *Accessibility:* Works with screen readers so everyone can easily confirm their address
+- *Custom Setup:* You can adjust the settings for each website or store as needed
+- *Failsafe Functionality:* Checks if your API Key is working before showing address fields. If your API key isn’t active or properly configured, customers can still manually enter their address
+
+= Customisable Features =
+
+- Automatically populate the organisation name based on the selected address
+- Add a separate Address Finder field above your address form. By default, it fills in the first address line when a suggestion is selected
+- Enable or disable address verification based on the selected country. This is useful if you're only supporting specific regions
+
+= Other Supported Forms/Plugins=
+
+AddressZen works with a wide range of form builders on Wordpress. Setup guides are available for:
+
+[Contact Form 7](https://docs.addresszen.com/docs/integrations/contact-form-7)
+[Formidable Forms](https://docs.addresszen.com/docs/integrations/formidable)
+[Forminator Forms](https://docs.addresszen.com/docs/integrations/formidable)
+[Ninja Forms](https://docs.addresszen.com/docs/integrations/ninja-forms)
+[Gutenberg Forms](https://docs.addresszen.com/docs/integrations/gutenberg)
+
+= Account & Pricing =
+
+To use our service, you'll need a separate AddressZen account, which you can create on our [sign-up page.](https://account.addresszen.com/users/sign_up?utm_source=wordpress&utm_medium=referral&utm_campaign=woocommerce).
+
+Enjoy a 30-day free trial to check out our features. For pricing details, please visit our [pricing.](https://addresszen.com/pricing?utm_source=wordpress&utm_medium=referral&utm_campaign=woocommerce)
+
+= Need Support? =
+
+If you need help with the installation or have any questions, feel free to [contact our support team.](https://addresszen.com/contact?utm_source=wordpress&utm_medium=referral&utm_campaign=woocommerce)
+
+== Installation ==
+
+= Wordpress Plugins =
+
+1. Install the plugin through the Wordpress plugins screen
+2. Activate the plugin through the 'Plugins' screen in WordPress
+3. Configure the plugin. Click on the WooCommerce link in the sidebar, then the `Integrations` tab on the settings page and finally `AddressZen`.
+4. Add your API Key. You will need to add your API Key from your AddressZen dashboard. Your first key will have a free test balance. To go live, you will need to prepurchase a lookup balance on your key.
+
+== Frequently Asked Questions ==
+
+= How do I create an AddressZen API Key? =
+
+You will need to create an account on Addresszen.com and an API key will be automatically generated for you on the dashboard.
+
+= Is this free to test? =
+
+Yes, every new account starts with 1,400 free verified addresses, valid for 12 months. If you require more, you can upgrade your plan and top up manually or with automatic renewal.
+
+= How much does this cost? =
+
+We offer flexible, pay-as-you-go pricing with no fixed monthly fees. Every plan includes access to both US and international address validation. You’re only charged when a full address is returned, and there are no limits on keystrokes. See our [pricing page](https://addresszen.com/pricing?utm_source=wordpress&utm_medium=referral&utm_campaign=woocommerce) or [contact us](https://addresszen.com/contact?utm_source=wordpress&utm_medium=referral&utm_campaign=woocommerce) to find out more.
+
+== Screenshots ==
+
+1. Address autocompletion on accounts pages
+2. Address autocompletion on checkout billing and shipping pages
+3. Admin console
+4. Admin console, second tab
+
+== Changelog ==
+
+= 1.0.0 =
+# 1.0.0 (2025-08-07)
+
+
+### Features
+
+* initial release of AddressZen WooCommerce plugin ([12b6245](https://github.com/addresszen/woocommerce/commit/12b62452a87a7639213ad09b459ef502f1e7bd5f))
+
+
+
+
+

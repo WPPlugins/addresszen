@@ -4,7 +4,7 @@ Donate link: https://addresszen.com/
 Tags: address, validation, search, checkout, data, addresszen
 Requires at least: 5.0
 Tested up to: 6.8
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires PHP: 7.4.0
 License: MIT
 License URI: https://github.com/addresszen/woocommerce/blob/master/LICENSE
@@ -96,6 +96,18 @@ We offer flexible, pay-as-you-go pricing with no fixed monthly fees. Every plan 
 4. Admin console, second tab
 
 == Changelog ==
+
+= 1.0.1 =
+## [1.0.1](https://github.com/addresszen/woocommerce/compare/1.0.0...1.0.1) (2025-09-17)
+
+
+### Bug Fixes
+
+* **axios:** bump @ideal-postcodes/address-finder from 5.2.4 to 5.2.6 ([4d22389](https://github.com/addresszen/woocommerce/commit/4d223892e885b20b673d6fac910ac3c2a4f2813a))
+
+
+
+
 
 = 1.0.0 =
 # 1.0.0 (2025-08-07)

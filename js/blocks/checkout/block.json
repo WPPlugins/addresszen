@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "addresszen/checkout-address-finder",
+  "version": "1.0.0",
+  "title": "AddressZen Address Lookup",
+  "category": "woocommerce",
+  "description": "Address search and verification for WooCommerce checkout",
+  "attributes": {
+    "lock": {
+      "type": "object",
+      "default": {
+        "remove": true,
+        "move": false
+      }
+    }
+  },
+  "textdomain": "addresszen",
+  "supports": {
+    "html": false
+  }
+}

@@ -3,13 +3,13 @@ Contributors: addresszen
 Donate link: https://addresszen.com/
 Tags: address, validation, search, checkout, data, addresszen
 Requires at least: 5.0
-Tested up to: 6.8
-Stable tag: 1.0.1
+Tested up to: 7.1
+Stable tag: 1.1.0
 Requires PHP: 7.4.0
 License: MIT
 License URI: https://github.com/addresszen/woocommerce/blob/master/LICENSE
 
-AddressZen Address Autocomplete for WooCommerce
+AddressZen Address Lookup for WooCommerce
 
 == Description ==
 
@@ -42,7 +42,7 @@ AddressZen Autocomplete can be added to:
 = Customisable Features =
 
 - Automatically populate the organisation name based on the selected address
-- Add a separate Address Finder field above your address form. By default, it fills in the first address line when a suggestion is selected
+- Add a separate Address Lookup field above your address form. By default, it fills in the first address line when a suggestion is selected
 - Enable or disable address verification based on the selected country. This is useful if you're only supporting specific regions
 
 = Other Supported Forms/Plugins=
@@ -96,6 +96,24 @@ We offer flexible, pay-as-you-go pricing with no fixed monthly fees. Every plan 
 4. Admin console, second tab
 
 == Changelog ==
+
+= 1.1.0 =
+# [1.1.0](https://github.com/addresszen/woocommerce/compare/1.0.2...1.1.0) (2026-09-02)
+
+
+### Bug Fixes
+
+* expose usZip5Only in classic frontend config ([f2b4540](https://github.com/addresszen/woocommerce/commit/f2b4540221716396f0966c4f2d30fa5deff5f40f))
+
+
+### Features
+
+* add WooCommerce Blocks checkout integration and migrate tests to Playwright ([3619d87](https://github.com/addresszen/woocommerce/commit/3619d8749ba7e0df53fd4c8865bf7fb567c07516))
+* **validation:** add US ZIP+4 to ZIP-5 truncation option ([07c8240](https://github.com/addresszen/woocommerce/commit/07c82400e3525253b75524f0eb912eade72108e8))
+
+
+
+
 
 = 1.0.1 =
 ## [1.0.1](https://github.com/addresszen/woocommerce/compare/1.0.0...1.0.1) (2025-09-17)

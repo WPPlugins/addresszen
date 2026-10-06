@@ -4,7 +4,7 @@ Donate link: https://addresszen.com/
 Tags: address, validation, search, checkout, data, addresszen
 Requires at least: 5.0
 Tested up to: 7.1
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 Requires PHP: 7.4.0
 License: MIT
 License URI: https://github.com/addresszen/woocommerce/blob/master/LICENSE
@@ -96,6 +96,24 @@ We offer flexible, pay-as-you-go pricing with no fixed monthly fees. Every plan 
 4. Admin console, second tab
 
 == Changelog ==
+
+= 1.2.0 =
+# [1.2.0](https://github.com/addresszen/woocommerce/compare/1.1.0...1.2.0) (2026-10-06)
+
+
+### Bug Fixes
+
+* **blocks:** fill billing address when using same address for billing ([e62df3b](https://github.com/addresszen/woocommerce/commit/e62df3b2ccd760b31d659c552ef594ae99566368)), closes [ideal-postcodes/woocommerce#949](https://github.com/ideal-postcodes/woocommerce/issues/949)
+
+
+### Features
+
+* allow customising the Address Finder label ([2117d89](https://github.com/addresszen/woocommerce/commit/2117d89ac5edf66a2d4629e097cb56137fe65f0e)), closes [ideal-postcodes/woocommerce#929](https://github.com/ideal-postcodes/woocommerce/issues/929)
+* **blocks:** populate a third address line field in the Blocks checkout ([f3af7cc](https://github.com/addresszen/woocommerce/commit/f3af7cce28c32cc32542468c1d5ee8f41abb1c60)), closes [ideal-postcodes/woocommerce#938](https://github.com/ideal-postcodes/woocommerce/issues/938)
+
+
+
+
 
 = 1.1.0 =
 # [1.1.0](https://github.com/addresszen/woocommerce/compare/1.0.2...1.1.0) (2026-09-02)

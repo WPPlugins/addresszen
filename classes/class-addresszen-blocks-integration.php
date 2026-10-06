@@ -111,6 +111,8 @@ class WC_AddressZen_Blocks_Integration implements IntegrationInterface {
             'removeOrganisation' => true,
             'populateCounty' => true,
             'autocompleteOverride' => '',
+            'addressFinderLabel' => '',
+            'addressLine3Field' => '',
             'limitLineOne' => false,
             'maxLineOne' => 40,
             'transliterate' => false,

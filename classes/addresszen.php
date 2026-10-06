@@ -41,6 +41,12 @@ if (!class_exists("WC_AddressZen_Integration")):
         "addresszen_autocomplete_override" => $this->get_option(
           "addresszen_autocomplete_override"
         ),
+        "addresszen_address_finder_label" => $this->get_option(
+          "addresszen_address_finder_label"
+        ),
+        "addresszen_address_line_3_field" => $this->get_option(
+          "addresszen_address_line_3_field"
+        ),
       ];
 
       add_action("woocommerce_update_options_integration_" . $this->id, [
@@ -166,6 +172,16 @@ if (!class_exists("WC_AddressZen_Integration")):
             "above_company" => __("Above Company Field", "addresszen"),
           ],
         ],
+        "addresszen_address_finder_label" => [
+          "id" => "addresszen_address_finder_label",
+          "title" => __("Address Finder Label", "addresszen"),
+          "type" => "text",
+          "description" => __(
+            "Customise the label shown on the separate Address Finder input field. Leave blank for the default.",
+            "addresszen"
+          ),
+          "default" => "",
+        ],
         "addresszen_hide_address_fields" => [
           "id" => "addresszen_hide_address_fields",
           "title" => __(
@@ -217,6 +233,16 @@ if (!class_exists("WC_AddressZen_Integration")):
             "addresszen"
           ),
           "default" => "yes",
+        ],
+        "addresszen_address_line_3_field" => [
+          "id" => "addresszen_address_line_3_field",
+          "title" => __("Third Address Line Field", "addresszen"),
+          "type" => "text",
+          "description" => __(
+            "Block checkout only. ID of an additional address field registered with woocommerce_register_additional_checkout_field (e.g. my-plugin/address-3) to receive the third address line. Leave blank to append the third line to Address line 2.",
+            "addresszen"
+          ),
+          "default" => "",
         ],
         "addresszen_overrides" => [
           "title" => __("Configuration Overrides", "addresszen"),
@@ -440,6 +466,12 @@ if (!class_exists("WC_AddressZen_Integration")):
         ),
         "autocompleteOverride" => $this->get_option(
           "addresszen_autocomplete_override"
+        ),
+        "addressFinderLabel" => $this->get_option(
+          "addresszen_address_finder_label"
+        ),
+        "addressLine3Field" => trim(
+          (string) $this->get_option("addresszen_address_line_3_field")
         ),
         // Validation settings
         "limitLineOne" => $this->to_bool(

@@ -19,6 +19,7 @@ jQuery(document).ready(function($) {
   function toggleSeparateFinderDeps() {
     var checked = getField('separate_finder').is(':checked');
     getRow('separate_finder_position').toggle(checked);
+    getRow('address_finder_label').toggle(checked);
     getRow('hide_address_fields').toggle(checked);
     getRow('allow_manual_entry').toggle(checked);
   }

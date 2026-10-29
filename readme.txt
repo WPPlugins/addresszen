@@ -4,7 +4,7 @@ Donate link: https://addresszen.com/
 Tags: address, validation, search, checkout, data, addresszen
 Requires at least: 5.0
 Tested up to: 7.1
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 Requires PHP: 7.4.0
 License: MIT
 License URI: https://github.com/addresszen/woocommerce/blob/master/LICENSE
@@ -82,7 +82,7 @@ You will need to create an account on Addresszen.com and an API key will be auto
 
 = Is this free to test? =
 
-Yes, every new account starts with 1,400 free verified addresses, valid for 12 months. If you require more, you can upgrade your plan and top up manually or with automatic renewal.
+Yes, every new account starts with 100 free lookups, valid for 30 days, covering US and international addresses. If you require more, you can upgrade your plan and top up manually or with automatic renewal.
 
 = How much does this cost? =
 
@@ -96,6 +96,18 @@ We offer flexible, pay-as-you-go pricing with no fixed monthly fees. Every plan 
 4. Admin console, second tab
 
 == Changelog ==
+
+= 1.2.1 =
+## [1.2.1](https://github.com/addresszen/woocommerce/compare/1.2.0...1.2.1) (2026-10-29)
+
+
+### Bug Fixes
+
+* state the 100-lookup, 30-day free trial in the WordPress.org listing ([31d659c](https://github.com/addresszen/woocommerce/commit/31d659c0195046a8921013302e8844aae06b1b06))
+
+
+
+
 
 = 1.2.0 =
 # [1.2.0](https://github.com/addresszen/woocommerce/compare/1.1.0...1.2.0) (2026-10-06)

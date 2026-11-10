@@ -4,7 +4,7 @@ Donate link: https://addresszen.com/
 Tags: address, validation, search, checkout, data, addresszen
 Requires at least: 5.0
 Tested up to: 7.1
-Stable tag: 1.2.1
+Stable tag: 1.2.2
 Requires PHP: 7.4.0
 License: MIT
 License URI: https://github.com/addresszen/woocommerce/blob/master/LICENSE
@@ -96,6 +96,21 @@ We offer flexible, pay-as-you-go pricing with no fixed monthly fees. Every plan 
 4. Admin console, second tab
 
 == Changelog ==
+
+= 1.2.2 =
+## [1.2.2](https://github.com/addresszen/woocommerce/compare/1.2.1...1.2.2) (2026-11-10)
+
+
+### Bug Fixes
+
+* **ci:** use the pinned pnpm version from package metadata ([f476b79](https://github.com/addresszen/woocommerce/commit/f476b79463188c86780db135dc3f94029d982617))
+* **dev:** make database readiness checks portable ([425b54e](https://github.com/addresszen/woocommerce/commit/425b54e1096e38ccd147b6100abd94855f7289fa))
+* **security:** [breaking] 10 dependency fixes (linkify-it, source-map-js, tar-fs, ws, axios, basic-ftp, follow-redirects, nanoid, svgo, serialize-javascript), CVSS max 8.7 ([9637155](https://github.com/addresszen/woocommerce/commit/9637155521198b156ba2b8084c9a39a8168fc9e3))
+* **security:** 10 dependency fixes (handlebars, shell-quote, websocket-driver, proxy-addr, rollup, form-data, immutable, joi, minimatch, node-forge) ([89111b4](https://github.com/addresszen/woocommerce/commit/89111b41514687b5c5dde2d03dc7f55e677f51b9))
+* **security:** complete dependency updates and patch deepmerge ([824e164](https://github.com/addresszen/woocommerce/commit/824e16419c3f15b6f79fafa1ecf872627fd52ab7))
+* **security:** declare overrides in package.json for pnpm 9 CI ([c0a5f89](https://github.com/addresszen/woocommerce/commit/c0a5f893c17e039de33f262c9967b12d7aceeeea))
+* **security:** ws 8.20.1 -> 8.21.0 (CVE-2026-48779) ([1e296a8](https://github.com/addresszen/woocommerce/commit/1e296a81318596ca49230cc0c70aac522e5bbebb))
+
 
 = 1.2.1 =
 ## [1.2.1](https://github.com/addresszen/woocommerce/compare/1.2.0...1.2.1) (2026-10-29)

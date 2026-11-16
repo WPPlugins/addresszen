@@ -4,7 +4,7 @@ Donate link: https://addresszen.com/
 Tags: address, validation, search, checkout, data, addresszen
 Requires at least: 5.0
 Tested up to: 7.1
-Stable tag: 1.2.2
+Stable tag: 1.2.3
 Requires PHP: 7.4.0
 License: MIT
 License URI: https://github.com/addresszen/woocommerce/blob/master/LICENSE
@@ -96,6 +96,15 @@ We offer flexible, pay-as-you-go pricing with no fixed monthly fees. Every plan 
 4. Admin console, second tab
 
 == Changelog ==
+
+= 1.2.3 =
+## [1.2.3](https://github.com/addresszen/woocommerce/compare/1.2.2...1.2.3) (2026-11-16)
+
+
+### Bug Fixes
+
+* support woocommerce 11.3 ([9c78d2b](https://github.com/addresszen/woocommerce/commit/9c78d2bc2705c75015855374592775be53ad4c37))
+
 
 = 1.2.2 =
 ## [1.2.2](https://github.com/addresszen/woocommerce/compare/1.2.1...1.2.2) (2026-11-10)

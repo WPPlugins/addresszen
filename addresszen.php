@@ -3,7 +3,7 @@
  * Plugin Name: AddressZen
  * Plugin URI: https://addresszen.com/woocommerce
  * Description: US and International address search and verification for WooCommerce and Wordpress
- * Version: 1.2.2
+ * Version: 1.2.3
  * Author: AddressZen
  * Author URI: https://addresszen.com/
  * Developer: AddressZen
@@ -12,7 +12,7 @@
  * Domain Path: /languages
  *
  * WC requires at least: 5.0.0
- * WC tested up to: 11.0.1
+ * WC tested up to: 11.3
  *
  * License: MIT
  * License URI: https://github.com/addresszen/woocommerce/blob/master/LICENSE

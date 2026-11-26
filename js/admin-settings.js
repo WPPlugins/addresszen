@@ -35,6 +35,6 @@ jQuery(document).ready(function($) {
   toggleLineOneDeps();
 
   // Run when checkboxes change
-  getField('separate_finder').change(toggleSeparateFinderDeps);
-  getField('limit_line_one').change(toggleLineOneDeps);
+  getField('separate_finder').on('change', toggleSeparateFinderDeps);
+  getField('limit_line_one').on('change', toggleLineOneDeps);
 });
